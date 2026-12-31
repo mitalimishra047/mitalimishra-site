@@ -325,3 +325,5 @@ h3 { font-size: 1.35rem; }
   .cause-photos { grid-template-columns: 1fr; }
   .cause-photos .p-tall { grid-column: auto; grid-row: auto; aspect-ratio: 4 / 5; }
 }
+.entry-photos { margin-top: 20px; scroll-margin-top: 100px; }
+.entry-photos .cause-photos { gap: 14px; }
