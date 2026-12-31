@@ -334,3 +334,5 @@ h3 { font-size: 1.35rem; }
 .moot-photos .m-wide { grid-column: 1 / -1; aspect-ratio: 3 / 2; }
 .moot-photos img { width: 100%; height: 100%; object-fit: cover; display: block; }
 @media (max-width: 860px) { .moot-photos { grid-template-columns: 1fr; } }
+.single-photo figure { margin: 0; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--line); background: var(--paper); max-width: 720px; }
+.single-photo img { width: 100%; height: auto; display: block; }
